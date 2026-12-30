@@ -226,3 +226,9 @@ The Java application will initially orchestrate Eclipse TITAN as an external com
 ## Progress
 
 No lessons have been marked complete yet. This README defines the planned curriculum and will evolve as the learning progresses.
+
+## Author
+
+**Ramakrishna Kommineni** — [GitHub](https://github.com/imramakrishnak)
+
+This repository is maintained as part of my independent learning and practical exploration of the Java programming language.
